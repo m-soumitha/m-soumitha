@@ -94,8 +94,6 @@ An application for generating synthetic tables with CTGAN and analyzing the resu
 
 <img src="https://streak-stats.demolab.com?user=m-soumitha&hide_border=true&background=0D1117&ring=7C3AED&fire=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22D3EE&sideLabels=A78BFA&dates=8B949E" alt="GitHub contribution streak for m-soumitha" />
 
-soumitha&bg_color=0d1117&color=c9d1d9&line=7c3aed&point=22d3ee&area=true&area_color=4c1d95&hide_border=true" width="100%" alt="GitHub activity graph for m-soumitha" />
-
 </div>
 
 ## Connect
