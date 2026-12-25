@@ -1,18 +1,117 @@
-# 💫 About Me:
-<br>👋 Hi, I'm Sri Soumitha<br><br>🎓 B.Tech Computer Science Student at SRM University AP<br><br>💻 Passionate about Software Development, AI and Data Science<br><br>🌱 Currently strengthening my Data Structures & Algorithms skills through Striver's A2Z Sheet.<br><br>🔬 Research Intern working on Disease Prediction using Frequent Pattern Mining and Machine Learning.<br><br>🚀 Exploring Artificial Intelligence, Backend Development and Problem Solving.<br><br>🎯 Goal: To become a Software Engineer at a top tech company while building impactful AI-powered applications.<br><br>✨ Always learning. Always building.
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4C1D95,100:0E7490&height=220&section=header&text=Sri%20Soumitha&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=From%20raw%20data%20to%20explainable%20decisions&descSize=18&descAlignY=58" width="100%" alt="Sri Soumitha: From raw data to explainable decisions" />
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sri-soumitha) 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=22D3EE&center=true&vCenter=true&width=430&lines=AI+%2F+ML+%7C+Generative+AI;Backend+Development;Data+Structures+and+Algorithms" alt="AI and ML, Generative AI, Backend Development, Data Structures and Algorithms" />
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Sketch Up](https://img.shields.io/badge/SketchUp-005F9E?style=for-the-badge&logo=sketchup&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=m-soumitha&theme=aura_dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=m-soumitha&theme=aura_dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=m-soumitha&theme=aura_dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**B.Tech Computer Science Engineering · 3rd Year · SRM University AP**
 
----
-[![](https://komarev.com/ghpvc/?username=m-soumitha&icon=0&color=0)](https://visitcount.itsvg.in)
+<a href="#featured-work">Projects</a> · <a href="#toolkit">Toolkit</a> · <a href="#currently-building-my-edge">Learning</a> · <a href="#connect">Connect</a>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</div>
+
+## About
+
+I build projects where **machine learning meets real problems**: tracing blockchain transactions, finding patterns in healthcare data and generating synthetic datasets.
+
+Python is my strongest language. I am working toward a **Software Engineering or AI/ML Engineering** role, sharpening my problem solving and engineering practice along the way.
+
+## Featured Work
+
+<table width="100%">
+<tr><td>
+
+### CryptoAttrib AI
+**Blockchain transaction attribution and risk analysis** · Smart India Hackathon project
+
+Uses graph-based tracing on Ethereum transactions to support risk scoring and evidence generation.
+
+`Transactions` → `Graph tracing` → `Risk score` → `Evidence`
+
+<sub><b>Python · Machine Learning · NetworkX · Ethereum analysis</b></sub>
+
+</td></tr>
+</table>
+
+<table width="100%">
+<tr><td>
+
+### Disease Co-occurrence Research
+**Explainable disease prediction from healthcare data** · Research project
+
+Mines frequent disease co-occurrence patterns and explores how ML and LLMs can make predictions easier to understand.
+
+`Health data` → `Pattern mining` → `ML prediction` → `LLM explanation`
+
+<sub><b>Apriori · FP-Growth · Association Rules · Explainable AI</b></sub>
+
+</td></tr>
+</table>
+
+<table width="100%">
+<tr><td>
+
+### ClickSynth AI
+**Synthetic tabular data generation and analysis**
+
+An application for generating synthetic tables with CTGAN and analyzing the results.
+
+`Source table` → `CTGAN` → `Synthetic data` → `Analysis`
+
+<sub><b>Python · Streamlit · SDV · Pandas</b></sub>
+
+</td></tr>
+</table>
+
+## Toolkit
+
+**Language and data**
+
+![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=22D3EE)
+![Pandas](https://img.shields.io/badge/Pandas-161B22?style=for-the-badge&logo=pandas&logoColor=A78BFA)
+![NetworkX](https://img.shields.io/badge/NetworkX-161B22?style=for-the-badge)
+
+**Used in projects**
+
+![Streamlit](https://img.shields.io/badge/Streamlit-161B22?style=for-the-badge&logo=streamlit&logoColor=22D3EE)
+![SDV](https://img.shields.io/badge/SDV-161B22?style=for-the-badge)
+![CTGAN](https://img.shields.io/badge/CTGAN-161B22?style=for-the-badge)
+
+## Currently Building My Edge
+
+| Focus | What I'm working on |
+|:--|:--|
+| **DSA** | Practicing with Striver's A2Z Sheet |
+| **AI / ML** | Strengthening model building and explainability |
+| **Generative AI** | Exploring practical LLM integration |
+| **Backend** | Learning to turn ideas and models into reliable services |
+
+## GitHub Activity
+
+<div align="center">
+
+<img src="https://github-stats-extended.vercel.app/api?username=m-soumitha&show_icons=true&hide_rank=true&hide=stars&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=C9D1D9" alt="GitHub statistics for m-soumitha" />
+
+<img src="https://streak-stats.demolab.com?user=m-soumitha&hide_border=true&background=0D1117&ring=7C3AED&fire=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22D3EE&sideLabels=A78BFA&dates=8B949E" alt="GitHub contribution streak for m-soumitha" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=m-soumitha&bg_color=0d1117&color=c9d1d9&line=7c3aed&point=22d3ee&area=true&area_color=4c1d95&hide_border=true" width="100%" alt="GitHub activity graph for m-soumitha" />
+
+</div>
+
+## Connect
+
+<div align="center">
+
+**Interested in software engineering and AI/ML opportunities.**
+
+<a href="https://github.com/m-soumitha"><img src="https://img.shields.io/badge/GitHub-m--soumitha-161B22?style=for-the-badge&logo=github" alt="GitHub" /></a>
+
+<!-- Add your real details, then move these lines outside the comment.
+<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-4C1D95?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-0E7490?style=for-the-badge" alt="Email" /></a>
+<a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge" alt="Portfolio" /></a>
+-->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E7490,50:4C1D95,100:0D1117&height=100&section=footer" width="100%" alt="" />
+
+</div>
